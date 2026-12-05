@@ -1,3 +1,3 @@
 """Paragon PR7-HX: a hex editor, the way HxD edits."""
 
-__version__ = "0.1.4"
+__version__ = "0.1.5"
